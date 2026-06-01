@@ -30,7 +30,6 @@
     overflow-x: hidden;
   }
 
-  /* STARS BACKGROUND */
   body::before {
     content: '';
     position: fixed;
@@ -54,16 +53,8 @@
     z-index: 1;
   }
 
-  /* HEADER */
-  .header {
-    text-align: center;
-    padding: 30px 20px 20px;
-  }
-  .header .emoji-row {
-    font-size: 2.5rem;
-    margin-bottom: 10px;
-    animation: bounce 1.5s infinite;
-  }
+  .header { text-align: center; padding: 30px 20px 20px; }
+  .header .emoji-row { font-size: 2.5rem; margin-bottom: 10px; animation: bounce 1.5s infinite; }
   @keyframes bounce {
     0%,100% { transform: translateY(0); }
     50% { transform: translateY(-8px); }
@@ -77,13 +68,8 @@
     background-clip: text;
     margin-bottom: 6px;
   }
-  .header p {
-    color: var(--azul);
-    font-size: 1.05rem;
-    font-weight: 700;
-  }
+  .header p { color: var(--azul); font-size: 1.05rem; font-weight: 700; }
 
-  /* PROGRESS BAR */
   .progress-wrap {
     background: rgba(255,255,255,0.1);
     border-radius: 20px;
@@ -106,13 +92,7 @@
     font-weight: 700;
   }
 
-  /* SCORE BADGE */
-  .score-badge {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin-bottom: 20px;
-  }
+  .score-badge { display: flex; justify-content: center; gap: 20px; margin-bottom: 20px; }
   .badge {
     background: rgba(255,255,255,0.07);
     border: 2px solid rgba(255,255,255,0.15);
@@ -127,7 +107,6 @@
   .badge.acertos { border-color: var(--verde); color: var(--verde); }
   .badge.erros { border-color: var(--vermelho); color: var(--vermelho); }
 
-  /* QUESTION CARD */
   .question-card {
     background: var(--card);
     border-radius: 24px;
@@ -150,7 +129,6 @@
     letter-spacing: 2px;
     margin-bottom: 10px;
   }
-
   .question-text {
     font-size: 1.25rem;
     font-weight: 800;
@@ -159,12 +137,7 @@
     color: #fff;
   }
 
-  /* FILL IN THE BLANK */
-  .fill-blank {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
+  .fill-blank { display: flex; flex-direction: column; gap: 12px; }
   .fill-blank input {
     width: 100%;
     padding: 14px 20px;
@@ -178,18 +151,9 @@
     outline: none;
     transition: border-color 0.2s, background 0.2s;
   }
-  .fill-blank input:focus {
-    border-color: var(--roxo);
-    background: rgba(108,99,255,0.12);
-  }
-  .fill-blank input.correct {
-    border-color: var(--verde);
-    background: rgba(149,224,108,0.15);
-  }
-  .fill-blank input.wrong {
-    border-color: var(--vermelho);
-    background: rgba(255,71,87,0.15);
-  }
+  .fill-blank input:focus { border-color: var(--roxo); background: rgba(108,99,255,0.12); }
+  .fill-blank input.correct { border-color: var(--verde); background: rgba(149,224,108,0.15); }
+  .fill-blank input.wrong { border-color: var(--vermelho); background: rgba(255,71,87,0.15); }
 
   .confirm-btn {
     margin-top: 8px;
@@ -208,11 +172,7 @@
   .confirm-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(108,99,255,0.5); }
   .confirm-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
 
-  /* OPTIONS */
-  .options {
-    display: grid;
-    gap: 12px;
-  }
+  .options { display: grid; gap: 12px; }
   .option-btn {
     display: flex;
     align-items: center;
@@ -236,15 +196,8 @@
     transform: translateX(4px);
   }
   .option-btn:disabled { cursor: not-allowed; }
-  .option-btn.selected { border-color: var(--amarelo); background: rgba(255,217,61,0.12); }
-  .option-btn.correct {
-    border-color: var(--verde) !important;
-    background: rgba(149,224,108,0.2) !important;
-  }
-  .option-btn.wrong {
-    border-color: var(--vermelho) !important;
-    background: rgba(255,71,87,0.2) !important;
-  }
+  .option-btn.correct { border-color: var(--verde) !important; background: rgba(149,224,108,0.2) !important; }
+  .option-btn.wrong { border-color: var(--vermelho) !important; background: rgba(255,71,87,0.2) !important; }
 
   .letter {
     min-width: 36px;
@@ -262,7 +215,6 @@
   .option-btn.correct .letter { background: var(--verde); color: #fff; }
   .option-btn.wrong .letter { background: var(--vermelho); color: #fff; }
 
-  /* FEEDBACK */
   .feedback {
     margin-top: 16px;
     padding: 14px 18px;
@@ -276,7 +228,6 @@
   .feedback.correct { background: rgba(149,224,108,0.15); border: 2px solid var(--verde); color: var(--verde); }
   .feedback.wrong { background: rgba(255,71,87,0.15); border: 2px solid var(--vermelho); color: #ff8a96; }
 
-  /* NEXT BUTTON */
   .next-btn {
     margin-top: 16px;
     padding: 14px 36px;
@@ -294,15 +245,8 @@
   .next-btn.show { display: inline-flex; align-items: center; gap: 8px; }
   .next-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 25px rgba(255,107,53,0.5); }
 
-  /* RESULT SCREEN */
-  .result-screen {
-    display: none;
-    text-align: center;
-    padding: 30px 20px;
-    animation: fadeIn 0.6s ease;
-  }
+  .result-screen { display: none; text-align: center; padding: 30px 20px; animation: fadeIn 0.6s ease; }
   .result-screen.show { display: block; }
-
   .result-emoji { font-size: 5rem; margin-bottom: 16px; }
   .result-title {
     font-family: 'Fredoka One', cursive;
@@ -313,42 +257,20 @@
     background-clip: text;
     margin-bottom: 10px;
   }
-  .result-score {
-    font-size: 1.3rem;
-    font-weight: 800;
-    color: var(--azul);
-    margin-bottom: 30px;
-  }
-
-  .result-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 14px;
-    margin: 24px 0;
-  }
+  .result-score { font-size: 1.3rem; font-weight: 800; color: var(--azul); margin-bottom: 30px; }
+  .result-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin: 24px 0; }
   .result-stat {
     background: rgba(255,255,255,0.06);
     border-radius: 18px;
     padding: 18px 10px;
     border: 2px solid rgba(255,255,255,0.1);
   }
-  .result-stat .num {
-    font-family: 'Fredoka One', cursive;
-    font-size: 2.2rem;
-    display: block;
-    margin-bottom: 4px;
-  }
+  .result-stat .num { font-family: 'Fredoka One', cursive; font-size: 2.2rem; display: block; margin-bottom: 4px; }
   .result-stat .label { font-size: 0.85rem; color: rgba(255,255,255,0.55); font-weight: 700; }
   .result-stat.acertos .num { color: var(--verde); }
   .result-stat.erros .num { color: var(--vermelho); }
   .result-stat.pct .num { color: var(--amarelo); }
-
-  .medal {
-    font-size: 4rem;
-    margin-bottom: 8px;
-    display: block;
-  }
-
+  .medal { font-size: 4rem; margin-bottom: 8px; display: block; }
   .restart-btn {
     padding: 16px 40px;
     border-radius: 50px;
@@ -364,11 +286,9 @@
   }
   .restart-btn:hover { transform: scale(1.05); }
 
-  /* CONFETTI */
   .confetti-piece {
     position: fixed;
-    width: 10px;
-    height: 10px;
+    width: 10px; height: 10px;
     border-radius: 2px;
     animation: confettiFall 3s ease-in forwards;
     z-index: 999;
@@ -399,12 +319,10 @@
       <div class="progress-bar" id="progressBar" style="width:0%"></div>
     </div>
     <div class="progress-label" id="progressLabel">Pergunta 1 de 20</div>
-
     <div class="score-badge">
       <div class="badge acertos">✅ <span id="acertosNum">0</span> Acertos</div>
       <div class="badge erros">❌ <span id="errosNum">0</span> Erros</div>
     </div>
-
     <div class="question-card" id="questionCard"></div>
   </div>
 
@@ -416,229 +334,152 @@ const questions = [
   {
     type: "choice",
     question: "O que é um circuito elétrico?",
-    options: [
-      "Um tipo de jogo de videogame",
-      "Um caminho por onde a eletricidade viaja",
-      "Um instrumento musical",
-      "Uma forma de transportar água"
-    ],
+    options: ["Um tipo de jogo de videogame","Um caminho por onde a eletricidade viaja","Um instrumento musical","Uma forma de transportar água"],
     answer: 1,
     feedback: "Ótimo! Um circuito elétrico é como uma estrada para a eletricidade — os elétrons percorrem esse caminho! ⚡"
   },
   {
     type: "choice",
     question: "Quais são os componentes básicos de um circuito elétrico?",
-    options: [
-      "Tesoura, régua e borracha",
-      "Fonte de energia, fios condutores e dispositivo elétrico",
-      "Tinta, pincel e papel",
-      "Bateria, lápis e borracha"
-    ],
+    options: ["Tesoura, régua e borracha","Fonte de energia, fios condutores e dispositivo elétrico","Tinta, pincel e papel","Bateria, lápis e borracha"],
     answer: 1,
     feedback: "Muito bem! Todo circuito elétrico precisa de uma fonte de energia (bateria), fios condutores e um dispositivo (como uma lâmpada)! 💡"
   },
   {
-    type: "fill",
-    question: "Complete: Os pequenos pedaços de eletricidade que se movem dentro do circuito são chamados de ___________.",
-    answer: "elétrons",
-    acceptList: ["eletrons", "elétrons", "elétron", "eletron"],
+    type: "choice",
+    question: "Os pequenos pedaços de eletricidade que se movem dentro do circuito são chamados de:",
+    options: ["Prótons", "Elétrons", "Nêutrons", "Átomos"],
+    answer: 1,
     feedback: "Correto! Os elétrons são as partículas que carregam a eletricidade pelo circuito! ⚛️"
   },
   {
     type: "choice",
     question: "O que é um LED?",
-    options: [
-      "Um tipo de bateria",
-      "Um fio condutor",
-      "Uma luzinha que acende quando passa corrente elétrica",
-      "Um interruptor de luz"
-    ],
+    options: ["Um tipo de bateria","Um fio condutor","Uma luzinha que acende quando passa corrente elétrica","Um interruptor de luz"],
     answer: 2,
     feedback: "Excelente! O LED é um componente que emite luz quando a corrente elétrica passa por ele! 💡"
   },
   {
     type: "choice",
     question: "Qual material foi usado nas aulas para criar os fios do circuito no desenho?",
-    options: [
-      "Papel higiênico",
-      "Papel alumínio",
-      "Papel de seda",
-      "Papel kraft"
-    ],
+    options: ["Papel higiênico","Papel alumínio","Papel de seda","Papel kraft"],
     answer: 1,
     feedback: "Isso mesmo! O papel alumínio conduz eletricidade e foi usado como fio no nosso circuito artístico! 🪙"
   },
   {
     type: "choice",
     question: "A bateria de moeda usada nas atividades tem qual voltagem?",
-    options: [
-      "1,5V",
-      "9V",
-      "3V",
-      "12V"
-    ],
+    options: ["1,5V","9V","3V","12V"],
     answer: 2,
     feedback: "Correto! Usamos a bateria de 3 Volts (3V) para acender o LED no nosso desenho! 🔋"
   },
   {
     type: "choice",
     question: "O que acontece quando você fecha o circuito elétrico dobrando o canto do papel?",
-    options: [
-      "O papel rasga",
-      "A bateria some",
-      "O LED apaga para sempre",
-      "O LED acende porque o circuito fica completo"
-    ],
+    options: ["O papel rasga","A bateria some","O LED apaga para sempre","O LED acende porque o circuito fica completo"],
     answer: 3,
     feedback: "Muito bem! Dobrar o canto fecha o circuito, permitindo que a corrente flua e o LED acenda! 🎉"
   },
   {
-    type: "fill",
-    question: "Na bateria, existe um polo ___________ e um polo ___________ . (escreva: positivo e negativo)",
-    answer: "positivo e negativo",
-    acceptList: ["positivo e negativo", "positivo negativo", "+ e -", "+ -"],
+    type: "choice",
+    question: "Na bateria, quais são os dois polos existentes?",
+    options: ["Quente e frio", "Positivo e negativo", "Grande e pequeno", "Aberto e fechado"],
+    answer: 1,
     feedback: "Perfeito! A bateria tem polo positivo (+) e polo negativo (−). É muito importante conectar corretamente! 🔋"
   },
   {
     type: "choice",
     question: "O canto dobrado do papel no circuito artístico funciona como o quê?",
-    options: [
-      "Uma decoração",
-      "Um interruptor (liga e desliga)",
-      "Uma fonte de energia",
-      "Um resistor"
-    ],
+    options: ["Uma decoração","Um interruptor (liga e desliga)","Uma fonte de energia","Um resistor"],
     answer: 1,
     feedback: "Ótimo! O canto dobrado funciona como um interruptor — quando você dobra, fecha o circuito e a luz acende! 🔛"
   },
   {
     type: "choice",
     question: "Qual ingrediente NÃO faz parte da receita da massinha elétrica?",
-    options: [
-      "Farinha",
-      "Sal",
-      "Vinagre",
-      "Açúcar"
-    ],
+    options: ["Farinha","Sal","Vinagre","Açúcar"],
     answer: 3,
     feedback: "Isso mesmo! A receita usa farinha, sal, vinagre e óleo — o açúcar não entra! A massinha conduz eletricidade graças ao sal! 🧂"
   },
   {
     type: "choice",
     question: "O que é uma fonte de energia em um circuito elétrico?",
-    options: [
-      "O fio que liga os componentes",
-      "A lâmpada ou LED que acende",
-      "A bateria ou tomada que fornece a energia",
-      "O interruptor que liga e desliga"
-    ],
+    options: ["O fio que liga os componentes","A lâmpada ou LED que acende","A bateria ou tomada que fornece a energia","O interruptor que liga e desliga"],
     answer: 2,
     feedback: "Correto! A fonte de energia, como a bateria, é quem fornece a energia para o circuito funcionar! ⚡"
   },
   {
     type: "choice",
     question: "O que é o Disco de Newton?",
-    options: [
-      "Um jogo de computador",
-      "Um disco com as cores do arco-íris que, ao girar, parece branco",
-      "Uma bateria especial",
-      "Um tipo de LED colorido"
-    ],
+    options: ["Um jogo de computador","Um disco com as cores do arco-íris que, ao girar, parece branco","Uma bateria especial","Um tipo de LED colorido"],
     answer: 1,
     feedback: "Maravilha! O Disco de Newton mostra que a luz branca é formada por todas as cores do arco-íris juntas! 🌈"
   },
   {
-    type: "fill",
-    question: "Complete: Os fios que permitem a passagem da eletricidade são chamados de fios ___________ .",
-    answer: "condutores",
-    acceptList: ["condutores", "condutor", "eletricos", "elétricos"],
+    type: "choice",
+    question: "Os fios que permitem a passagem da eletricidade são chamados de fios:",
+    options: ["Isolantes", "Magnéticos", "Condutores", "Plásticos"],
+    answer: 2,
     feedback: "Correto! Fios condutores são materiais que deixam a eletricidade passar livremente! ⚡"
   },
   {
     type: "choice",
     question: "Na Aula 3, além do circuito elétrico, os alunos montaram um circuito com qual componente para o disco de Newton?",
-    options: [
-      "Alto-falante",
-      "Motor DC",
-      "Lâmpada incandescente",
-      "Campainha"
-    ],
+    options: ["Alto-falante","Motor DC","Lâmpada incandescente","Campainha"],
     answer: 1,
     feedback: "Isso mesmo! Usamos um motor DC (corrente contínua) com uma chave liga/desliga para girar o Disco de Newton! 🔄"
   },
   {
     type: "choice",
     question: "Por que devemos ter cuidado ao manusear baterias?",
-    options: [
-      "Porque elas são muito pesadas",
-      "Porque elas podem cair e quebrar o circuito",
-      "Por segurança — baterias guardam energia elétrica e devem ser usadas corretamente",
-      "Porque são caras e podem sumir"
-    ],
+    options: ["Porque elas são muito pesadas","Porque elas podem cair e quebrar o circuito","Por segurança — baterias guardam energia elétrica e devem ser usadas corretamente","Porque são caras e podem sumir"],
     answer: 2,
     feedback: "Muito bem! Segurança sempre em primeiro lugar! Baterias armazenam energia e devem ser manuseadas com cuidado! 🦺"
   },
   {
     type: "choice",
     question: "O pensamento computacional que foi trabalhado nas aulas envolve:",
-    options: [
-      "Jogar games no computador",
-      "Identificar padrões e seguir sequências de instruções para montar o circuito",
-      "Digitar textos no teclado",
-      "Assistir vídeos na internet"
-    ],
+    options: ["Jogar games no computador","Identificar padrões e seguir sequências de instruções para montar o circuito","Digitar textos no teclado","Assistir vídeos na internet"],
     answer: 1,
     feedback: "Excelente! Seguir os passos em ordem para montar o circuito é exatamente pensamento computacional — assim como programar um robô! 🤖"
   },
   {
-    type: "fill",
-    question: "Complete: A eletricidade flui através de um ___________ até a lâmpada e depois volta para a fonte de energia, formando um circuito.",
-    answer: "fio",
-    acceptList: ["fio", "fios", "cabo", "condutor"],
-    feedback: "Certo! A eletricidade percorre o fio (condutor) para chegar até a lâmpada ou LED! 💡"
+    type: "choice",
+    question: "A eletricidade flui através de um ___________ até a lâmpada e depois volta para a fonte, formando um circuito.",
+    options: ["Cano de água", "Fio condutor", "Pedaço de madeira", "Papel de seda"],
+    answer: 1,
+    feedback: "Certo! A eletricidade percorre o fio condutor para chegar até a lâmpada ou LED! 💡"
   },
   {
     type: "choice",
     question: "Qual material da lista abaixo é um BOM condutor de eletricidade?",
-    options: [
-      "Borracha",
-      "Papel alumínio",
-      "Plástico",
-      "Madeira"
-    ],
+    options: ["Borracha","Papel alumínio","Plástico","Madeira"],
     answer: 1,
-    feedback: "Muito bem! O papel alumínio (metal) conduz eletricidade. Borracha, plástico e madeira são isolantes — não deixam a eletricidade passar! 🪙"
+    feedback: "Muito bem! O papel alumínio (metal) conduz eletricidade. Borracha, plástico e madeira são isolantes! 🪙"
   },
   {
     type: "choice",
     question: "Qual é o objetivo principal das aulas de Robótica Maker sobre Circuitos?",
-    options: [
-      "Aprender a cozinhar receitas diferentes",
-      "Entender como a eletricidade funciona e criar projetos criativos com circuitos",
-      "Aprender a programar jogos",
-      "Estudar animais e plantas"
-    ],
+    options: ["Aprender a cozinhar receitas diferentes","Entender como a eletricidade funciona e criar projetos criativos com circuitos","Aprender a programar jogos","Estudar animais e plantas"],
     answer: 1,
     feedback: "Perfeito! As aulas ensinam como a eletricidade funciona de forma prática e criativa, combinando ciência, arte e tecnologia! 🚀"
   },
   {
     type: "choice",
     question: "O que acontece com a lâmpada quando o circuito elétrico está ABERTO (desconectado)?",
-    options: [
-      "Ela acende mais forte",
-      "Ela pisca",
-      "Ela fica apagada porque a eletricidade não consegue circular",
-      "Ela muda de cor"
-    ],
+    options: ["Ela acende mais forte","Ela pisca","Ela fica apagada porque a eletricidade não consegue circular","Ela muda de cor"],
     answer: 2,
     feedback: "Correto! Com o circuito aberto, a corrente elétrica não consegue circular e a lâmpada (ou LED) fica apagada! 🔓"
   }
 ];
 
-let current = 0;
-let acertos = 0;
-let erros = 0;
-let answered = false;
+let current = 0, acertos = 0, erros = 0, answered = false;
+
+function normalizar(str) {
+  return str.trim().toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/\s+/g, " ");
+}
 
 function renderQuestion() {
   answered = false;
@@ -662,8 +503,9 @@ function renderQuestion() {
     html += `</div>`;
   } else {
     html += `<div class="fill-blank">
-               <input type="text" id="fillInput" placeholder="Digite sua resposta aqui..." 
-                      onkeydown="if(event.key==='Enter') checkFill()" autocomplete="off" autocorrect="off" spellcheck="false" />
+               <input type="text" id="fillInput" placeholder="Digite sua resposta aqui..."
+                      onkeydown="if(event.key==='Enter') checkFill()"
+                      autocomplete="off" autocorrect="off" spellcheck="false" />
                <button class="confirm-btn" id="confirmBtn" onclick="checkFill()">✅ Confirmar Resposta</button>
              </div>`;
   }
@@ -706,16 +548,26 @@ function selectOption(idx) {
 
 function checkFill() {
   if (answered) return;
+
   const input = document.getElementById('fillInput');
-  const val = input.value.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const val = normalizar(input.value);
+
+  // Não aceita resposta vazia ou muito curta (menos de 2 caracteres)
+  if (val.length < 2) {
+    input.focus();
+    return;
+  }
+
   const q = questions[current];
-  const accept = q.acceptList.map(a => a.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""));
+  // Comparação EXATA: a resposta do aluno precisa bater com uma das opções aceitas
+  const accept = q.acceptList.map(a => normalizar(a));
+  const isCorrect = accept.some(a => val === a);
 
   answered = true;
   input.disabled = true;
   document.getElementById('confirmBtn').disabled = true;
 
-  if (accept.some(a => val === a || val.includes(a) || a.includes(val))) {
+  if (isCorrect) {
     acertos++;
     input.classList.add('correct');
     showFeedback(true, q.feedback);
@@ -767,18 +619,9 @@ function showResult() {
     <div class="result-title">${titulo}</div>
     <div class="result-score">Você acertou ${acertos} de ${questions.length} perguntas!</div>
     <div class="result-grid">
-      <div class="result-stat acertos">
-        <span class="num">${acertos}</span>
-        <span class="label">✅ Acertos</span>
-      </div>
-      <div class="result-stat erros">
-        <span class="num">${erros}</span>
-        <span class="label">❌ Erros</span>
-      </div>
-      <div class="result-stat pct">
-        <span class="num">${pct}%</span>
-        <span class="label">🎯 Aproveitamento</span>
-      </div>
+      <div class="result-stat acertos"><span class="num">${acertos}</span><span class="label">✅ Acertos</span></div>
+      <div class="result-stat erros"><span class="num">${erros}</span><span class="label">❌ Erros</span></div>
+      <div class="result-stat pct"><span class="num">${pct}%</span><span class="label">🎯 Aproveitamento</span></div>
     </div>
     <button class="restart-btn" onclick="restartQuiz()">🔄 Tentar Novamente</button>
   `;
